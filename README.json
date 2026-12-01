@@ -78,7 +78,7 @@
                 "id": 131377180,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:55:04Z",
+                "last_commit": "2026-12-01T00:46:15Z",
                 "open_issues": 5,
                 "owner": "3846masa",
                 "repo": "lit-date",
@@ -223,7 +223,7 @@
                 "open_issues": 50,
                 "owner": "developit",
                 "repo": "htm",
-                "stars": 9047,
+                "stars": 9048,
                 "topics": [
                   "babel",
                   "babel-plugin",
@@ -330,7 +330,7 @@
                 "id": 155976403,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2024-10-16T02:48:03Z",
+                "last_commit": "2026-12-01T04:54:47Z",
                 "open_issues": 1,
                 "owner": "terkelg",
                 "repo": "facon",
@@ -690,7 +690,7 @@
                 "id": 42783737,
                 "language": "JavaScript",
                 "license": "ISC",
-                "last_commit": "2026-11-27T17:04:50Z",
+                "last_commit": "2026-11-30T21:29:30Z",
                 "open_issues": 70,
                 "owner": "felixfbecker",
                 "repo": "node-sql-template-strings",
@@ -829,7 +829,7 @@
                 "id": 598315,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:14:19Z",
+                "last_commit": "2026-11-30T05:50:48Z",
                 "open_issues": 45,
                 "owner": "devpunks",
                 "repo": "snuggsi",
@@ -889,7 +889,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:53:48.989Z",
+    "last_updated": "2026-12-01T07:17:31.657Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of libraries and learning resources for ES2015 tagged template literals",
